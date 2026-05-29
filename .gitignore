@@ -1,0 +1,69 @@
+# =========================
+# GLOBAL / OS / IDE
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# FRONTEND (React / Vite / Node)
+# =========================
+# Dependencies
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+
+# Production / Build files
+frontend/dist/
+frontend/build/
+
+# Environment Variables (CRITICAL: Never commit secrets)
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# =========================
+# BACKEND (Django / DRF / Python)
+# =========================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+backend/venv/
+backend/env/
+backend/.venv/
+venv/
+env/
+
+# Database (Do not commit your local test database)
+backend/db.sqlite3
+
+# Environment Variables (CRITICAL)
+backend/.env
+
+# Django specific
+*.log
+backend/local_settings.py
+
+# Media / Static files (User-uploaded files or collected static files)
+backend/media/
+backend/staticfiles/
+backend/static_root/
+
+# =========================
+# MISC
+# =========================
+coverage/
+*.bak
